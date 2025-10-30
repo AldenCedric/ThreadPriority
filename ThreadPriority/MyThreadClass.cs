@@ -13,9 +13,9 @@ namespace ThreadPriority
         {
             for (int i = 0; i < 2; i++)
             {
-                Thread.Sleep(500); // Suspend for 0.5 seconds
                 Thread thread = Thread.CurrentThread;
-                Console.WriteLine("Name of Thread: " + thread.Name + " = " + i);
+                Console.WriteLine("Name of Thread: " + thread.Name + " Process = " + i);
+                Thread.Sleep(500);
             }
         }
 
@@ -23,9 +23,9 @@ namespace ThreadPriority
         {
             for (int i = 0; i < 6; i++)
             {
-                Thread.Sleep(1500); // Suspend for 1.5 seconds
                 Thread thread = Thread.CurrentThread;
-                Console.WriteLine("Name of Thread: " + thread.Name + " = " + i);
+                Console.WriteLine("Name of Thread: " + thread.Name + " Process = " + i);
+                Thread.Sleep(1500);
             }
         }
     }

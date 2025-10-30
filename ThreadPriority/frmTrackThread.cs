@@ -23,6 +23,7 @@ namespace ThreadPriority
             InitializeComponent();
             AllocConsole();
         }
+
         [System.Runtime.InteropServices.DllImport("kernel32.dll")]
         private static extern bool AllocConsole();
 
@@ -40,12 +41,12 @@ namespace ThreadPriority
             threadC.Name = "Thread C";
             threadD.Name = "Thread D";
 
-            threadA.Priority = ThreadPriority.Highest;
-            threadB.Priority = ThreadPriority.Normal;
-            threadC.Priority = ThreadPriority.AboveNormal;
-            threadD.Priority = ThreadPriority.BelowNormal;
+            threadA.Priority = System.Threading.ThreadPriority.Highest;
+            threadB.Priority = System.Threading.ThreadPriority.Normal;
+            threadC.Priority = System.Threading.ThreadPriority.AboveNormal;
+            threadD.Priority = System.Threading.ThreadPriority.BelowNormal;
 
-            Console.WriteLine("Starting all threads...\n");
+            Console.WriteLine("-Thread Starts-");
             threadA.Start();
             threadB.Start();
             threadC.Start();
